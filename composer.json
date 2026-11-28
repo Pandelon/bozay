@@ -56,6 +56,9 @@
             "drupal/core-composer-scaffold": true,
             "drupal/core-project-message": true,
             "symfony/runtime": true
+        },
+        "platform": {
+            "php": "8.3.37"
         }
     },
     "extra": {
